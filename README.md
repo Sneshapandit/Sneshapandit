@@ -12,7 +12,7 @@ I'm an AI and Data Science engineer from Nashik, India. I build data pipelines, 
 
 - 🎓 B.E. in Artificial Intelligence and Data Science, K.K. Wagh Institute, Nashik
 - 💼 Previously an AI and Data Engineering Intern at Lexabari, working on search across thousands of legal documents
-- 📄 Published *Next-Generation Diagnosis: Using AI for Early Lung Disease Detection*
+- 📄 Published [*Next-Generation Diagnosis: Using AI for Early Lung Disease Detection*](https://ges-coengg.org/wp-content/uploads/2025/04/Swayamprakash_126_papers-v2-1.pdf#page=224) in the Swayamprakash Journal of Research, April 2025
 - 🔍 Open to AI Engineer, Data Engineer and Python Automation roles
 
 ## 📌 Projects
