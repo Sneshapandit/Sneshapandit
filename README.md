@@ -20,6 +20,7 @@ I'm an AI and Data Science engineer from Nashik, India. I build data pipelines, 
 | Project | What it does | Built with |
 |---|---|---|
 | [Airline Delay Analysis](https://github.com/Sneshapandit/airline-delay-analysis) | Finds what drives delays across 5.8 million US flights | Python, SQL, Power BI |
+| [Banking Loan Risk Analysis](https://github.com/Sneshapandit/banking-loan-risk-analysis) | Finds risky loans and recommends where to lend an extra ₹2 crore | Python, SQL, Power BI |
 | [Network Anomaly Detection](https://github.com/Sneshapandit/network-anomaly-detection) | Flags unusual network traffic with an autoencoder | TensorFlow, Scikit-learn, Streamlit |
 | [Chest X-Ray Classifier](https://github.com/Sneshapandit/chest-xray-classifier) | Classifies X-rays into five classes, for research | TensorFlow, ResNet50, DenseNet121 |
 | [Wikipedia Q&A Assistant](https://github.com/Sneshapandit/wikipedia-rag) | Answers questions with links to its sources | FAISS, Sentence-Transformers, Streamlit |
