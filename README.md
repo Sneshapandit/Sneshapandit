@@ -19,11 +19,12 @@ I'm an AI and Data Science engineer from Nashik, India. I build data pipelines, 
 
 | Project | What it does | Built with |
 |---|---|---|
+| [Indian Law Search](https://github.com/Sneshapandit/indian-law-search) ([live app](https://indian-law-search.streamlit.app)) | Finds the right section of Indian law from an everyday question | Embeddings, BM25, reranking, Streamlit |
 | [Airline Delay Analysis](https://github.com/Sneshapandit/airline-delay-analysis) | Finds what drives delays across 5.8 million US flights | Python, SQL, Power BI |
 | [Banking Loan Risk Analysis](https://github.com/Sneshapandit/banking-loan-risk-analysis) | Finds risky loans and recommends where to lend an extra ₹2 crore | Python, SQL, Power BI |
 | [Network Anomaly Detection](https://github.com/Sneshapandit/network-anomaly-detection) | Flags unusual network traffic with an autoencoder | TensorFlow, Scikit-learn, Streamlit |
 | [Chest X-Ray Classifier](https://github.com/Sneshapandit/chest-xray-classifier) | Classifies X-rays into five classes, for research | TensorFlow, ResNet50, DenseNet121 |
-| [Wikipedia Q&A Assistant](https://github.com/Sneshapandit/wikipedia-rag) | Answers questions with links to its sources | FAISS, Sentence-Transformers, Streamlit |
+| [Wikipedia Q&A Assistant](https://github.com/Sneshapandit/wikipedia-rag) ([live app](https://snesha-wikipedia-assistant.streamlit.app)) | Answers questions with links to its sources | FAISS, Sentence-Transformers, Streamlit |
 | [Sea Level Dashboard](https://github.com/Sneshapandit/sea-level-dashboard) | Shows sea level change from 1880 to 2022 | Power BI, DAX |
 | [Marks Prediction Pipeline](https://github.com/Sneshapandit/student-marks-mlops-pipeline) | Tests and retrains a model on every push | Scikit-learn, pytest |
 
